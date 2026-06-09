@@ -1,0 +1,13 @@
+Versione v4 - privacy/GDPR light
+
+Aggiornamenti:
+- aggiunto banner informativo privacy/cookie;
+- aggiunte pagine privacy.html e cookie-policy.html;
+- aggiunti link Privacy e Cookie nel footer;
+- rimossi Google Fonts esterni: il sito usa font di sistema per ridurre chiamate a terze parti;
+- confermata assenza di analytics, pixel pubblicitari, mappe incorporate e cookie di profilazione;
+- ottimizzato logo tondo homepage a 800x800 px;
+- sitemap aggiornata con privacy e cookie policy.
+
+Nota:
+questa implementazione copre il sito statico. Per tesseramenti, minori, foto/video, certificati, soci, sponsor, fornitori e mailing list servono informative/moduli separati e aggiornati dalla società.

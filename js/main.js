@@ -8,6 +8,33 @@
 
   if (year) year.textContent = new Date().getFullYear();
 
+
+  const privacyNotice = document.querySelector('[data-privacy-notice]');
+  const privacyAccept = document.querySelector('[data-privacy-accept]');
+  const privacyStorageKey = 'pm_privacy_notice_v1';
+
+  const storage = {
+    get(key) {
+      try { return window.localStorage.getItem(key); }
+      catch (_) { return null; }
+    },
+    set(key, value) {
+      try { window.localStorage.setItem(key, value); }
+      catch (_) {}
+    }
+  };
+
+  if (privacyNotice && storage.get(privacyStorageKey) !== 'ok') {
+    privacyNotice.hidden = false;
+  }
+
+  if (privacyAccept && privacyNotice) {
+    privacyAccept.addEventListener('click', () => {
+      storage.set(privacyStorageKey, 'ok');
+      privacyNotice.hidden = true;
+    });
+  }
+
   const setHeaderState = () => {
     if (!header) return;
     header.classList.toggle('is-scrolled', window.scrollY > 18);
